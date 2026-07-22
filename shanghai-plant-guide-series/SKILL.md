@@ -86,8 +86,8 @@ Keep them clearly separated.
 
 ## When to use component files
 
-- Read `/Users/xiaoqian/.codex/skills/shanghai-plant-guide/SKILL.md` for the scientific stage.
-- Read `/Users/xiaoqian/.codex/skills/shanghai-plant-guide-kids/SKILL.md` for the rewriting stage.
+- Read [../shanghai-plant-guide/SKILL.md](../shanghai-plant-guide/SKILL.md) for the scientific stage.
+- Read [../shanghai-plant-guide-kids/SKILL.md](../shanghai-plant-guide-kids/SKILL.md) for the rewriting stage.
 
 ## Validation before answering
 
