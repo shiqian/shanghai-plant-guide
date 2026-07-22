@@ -1,0 +1,7 @@
+interface:
+  display_name: "Shanghai Plant Guide"
+  short_description: "Reliable child-friendly Shanghai plant guides"
+  default_prompt: "Use $shanghai-plant-guide to create a source-backed children's plant guide for a Shanghai plant from its name."
+
+policy:
+  allow_implicit_invocation: true
