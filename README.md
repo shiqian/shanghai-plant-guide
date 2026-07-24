@@ -71,14 +71,3 @@ Expected outputs follow the fixed structures in the skill files, including `ËØÅÊ
 ## Development checklist
 
 When changing a skill, update its `SKILL.md` and the linked reference template together. Check that the output headings, source policy, and two-stage ordering still agree, then review the diff for unsupported claims or duplicated taxonomy.
-
-## Publishing the split repository
-
-After creating an empty GitHub repository for this project, connect it and publish the single branch:
-
-```bash
-git remote add origin https://github.com/<account>/<repository>.git
-git push -u origin master
-```
-
-Repeat the same process from the standalone Family Picturebook Generator directory for its own repository. Keep the old mixed repository as an archive until both new remotes have been checked.
