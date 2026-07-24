@@ -1,21 +1,14 @@
-# Examples
+# Real output examples
 
-These examples are prompt fixtures rather than pre-filled plant facts. They show the intended entry points without smuggling unsupported claims into the repository.
+These are complete, source-backed examples of the two-stage workflow:
 
-## Scientific stage
+1. scientific dossier with `shanghai-plant-guide`;
+2. child-facing rewrite with `shanghai-plant-guide-kids`.
 
-```text
-Use shanghai-plant-guide for [plant name].
-First lock the Shanghai-default taxon, then produce the fixed scientific dossier.
-Use authoritative sources and mark every unresolved field explicitly.
-```
+The examples intentionally show taxon locking and uncertainty handling. `玉兰` is locked to the Shanghai-default white yulan, *Magnolia denudata*, rather than the hybrid commonly called 二乔玉兰.
 
-## Linked series
+- [`yulan.md`](yulan.md) — 玉兰 / 白玉兰
+- [`guihua.md`](guihua.md) — 桂花 / 木犀
 
-```text
-Use shanghai-plant-guide-series for [plant name].
-Return the scientific dossier first, then rewrite only that dossier for ages 5–8.
-```
-
-The exact required headings and field-level rules live in the three skill directories at the repository root.
+Sources were checked on 2026-07-24. The files are demonstrations of skill output, not a substitute for a fresh dossier when plant names, local planting contexts, or source evidence change.
 
