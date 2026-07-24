@@ -1,6 +1,6 @@
 # Shanghai Plant Guide
 
-Source-backed Codex skills for identifying and explaining plants commonly encountered in Shanghai.
+Source-backed Codex skills for creating scientific and child-friendly guides to plants commonly encountered in Shanghai.
 
 ## What this project does
 
