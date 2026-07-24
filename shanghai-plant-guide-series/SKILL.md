@@ -66,6 +66,16 @@ By default, return:
 
 If the user asks only for the final child version, you may still run both stages internally but return only the child version unless the user asks to see the scientific dossier too.
 
+When this workflow feeds `family-picturebook-generator`, preserve both outputs in the receiving project's locked plant folder:
+
+```text
+output/<plant-slug>/source/
+├── scientific-dossier.md
+└── child-guide.md
+```
+
+Use a stable lowercase plant slug such as `yulan`, `guihua`, or `gou-shu`. Do not write these handoff files into the Shanghai skill repository, its `examples/` directory, or an ad-hoc output folder. The picturebook generator then reads the scientific dossier as the factual authority and the child guide as the narrative source.
+
 ## Output packaging
 
 When returning both stages, use this order:

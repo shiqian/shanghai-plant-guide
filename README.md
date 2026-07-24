@@ -35,6 +35,18 @@ It includes a linked workflow for producing both a scientific dossier and a chil
 
 The skills are deliberately documentation-first: the visible structure is the workflow, templates, source policy, and validation rules rather than an opaque application layer.
 
+## Picturebook handoff
+
+When using `shanghai-plant-guide-series` before `family-picturebook-generator`, preserve the two outputs in the receiving picturebook project's locked output folder:
+
+```text
+output/<plant-slug>/source/
+├── scientific-dossier.md
+└── child-guide.md
+```
+
+This keeps the factual source, child-facing rewrite, picturebook specifications, final pages, and QA report together for one plant.
+
 ## Setup
 
 1. Clone this repository.
