@@ -45,7 +45,7 @@ No Python, Node.js, database, or API key is required by the repository itself. S
 
 ## Examples
 
-The [`examples/`](examples/) directory contains complete, source-backed outputs for [玉兰](examples/yulan.md) and [桂花](examples/guihua.md). Each file shows the scientific dossier first and the child-facing rewrite second.
+The [`examples/`](examples/) directory contains complete, source-backed outputs for [玉兰](examples/yulan.md), [桂花](examples/guihua.md), and [构树](examples/gou-shu.md). Each file shows the scientific dossier first and the child-facing rewrite second.
 
 ## Example prompts
 
