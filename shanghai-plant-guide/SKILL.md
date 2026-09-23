@@ -58,6 +58,8 @@ This skill should assume the following standing user preferences unless the user
    - `直接文献依据`
    - `命名规则可稳妥解释`
    - `词源学常见解释`
+   - `在线资料归纳，未见植物学原始命名说明`
+   - `民间说法/地方传说，仅作文化解释`
    - `未查到可靠依据，不作推断`
 9. Folk stories, local sayings, and cultural anecdotes may be included only when clearly labeled and must never be merged into the factual explanation.
 10. Folklore, poetry, and traditional cultural material are required collection fields. If no reliable material is found, state that explicitly instead of omitting the section silently.
@@ -65,6 +67,9 @@ This skill should assume the following standing user preferences unless the user
 12. Morphology must be species-locked: do not mix in traits from congeners, cultivars, broader family descriptions, or horticultural generalizations unless they are explicitly labeled as comparison notes outside the main morphology section.
 13. Family-name and genus-name explanations must be expanded enough for a non-specialist reader. Do not stop at formulas like `模式属 + -aceae`; explain what the type genus is, what kind of plants it includes, and why that helps the reader understand the family name.
 14. When the user gives a common name, default to the most commonly encountered Shanghai greening taxon or cultivated form, not merely the botanically broadest interpretation. State this choice explicitly in the dossier.
+
+15. Name-origin fallback protocol: the objective is to explain why a plant is called that way, even when no authoritative scientific source discusses the name. Search in this order: botanical nomenclatural sources; authoritative Chinese plant dictionaries or floras; university, botanical-garden, museum, or institutional horticultural pages; reputable online name/etymology references; and finally clearly attributed folklore or local usage. A lower-tier source may supplement a silent higher-tier source, but it must never be upgraded into a scientific fact.
+16. If the origin remains uncertain, give the most defensible explanation available and state the limit explicitly. Use wording such as `现有资料通常解释为……，但尚未查到该物种命名者或植物志对这一名称的直接说明` rather than silently omitting the field. If no explanation survives source checking, write `未查到可靠依据，不作推断`.
 
 ## Workflow
 
@@ -222,10 +227,12 @@ Do not list an unnamed comparison such as `某园艺种` without at least giving
 2. For every section, keep short inline citations or a final evidence list.
 3. If a citation cannot be verified, do not present an exact edition, page, year, or document title from memory.
 4. Avoid fake precision. For example, do not claim a specific volume or page unless actually confirmed.
-5. For name origins, tag each explanation with one of four evidence labels:
+5. For name origins, tag each explanation with one of the following evidence labels:
    - `直接文献依据`
    - `命名规则可稳妥解释`
    - `词源学常见解释`
+   - `在线资料归纳，未见植物学原始命名说明`
+   - `民间说法/地方传说，仅作文化解释`
    - `未查到可靠依据`
 6. Treat `科名 = 属名 + -aceae` as `命名规则可稳妥解释`, not as historical anecdote.
 7. Treat Latin color or shape epithets such as `rubra`, `alba`, `grandiflora` as `命名规则可稳妥解释` only when the underlying Latin meaning is standard and the plant trait match is clear.
@@ -235,6 +242,7 @@ Do not list an unnamed comparison such as `某园艺种` without at least giving
    - `地方传说`
    - `文学表达`
 10. If no reliable source is available for the folk material, it may still be included only when explicitly framed as unverified folklore and kept out of the evidence chain for scientific claims.
+10a. For a Chinese common name, alias, English common name, or genus-name story that lacks a scientific etymology source, it is acceptable to cite an identifiable online reference or synthesize a cautious explanation from standard word meaning plus the plant's documented appearance, habitat, use, or naming history. Label it `在线资料归纳，未见植物学原始命名说明` and distinguish it from direct historical proof. Never invent a person, event, legend, or naming date to fill the gap.
 11. Poetry must be attributed. If a line is only later associated with the plant rather than directly naming it, say so clearly.
 12. English common names must include both:
    - the name itself

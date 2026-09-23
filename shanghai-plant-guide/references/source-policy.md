@@ -71,7 +71,28 @@ Only include if directly sourced from:
 3. reputable cultural reference works
 
 Do not convert folklore into fact.
-Do not use unsourced internet summaries as evidence for poems, folklore, or naming stories.
+Do not use anonymous or unsourced internet summaries as evidence for poems or folklore. For naming origins, follow the dedicated fallback policy below and label web-based explanations accordingly.
+
+### G. Name origin when scientific sources are silent
+
+Name-origin explanation is still required even when a flora or nomenclatural source does not discuss it. Search in this order:
+
+1. Original nomenclatural or taxonomic publication, when available.
+2. Authoritative plant dictionaries, floras, herbarium records, or institutional name studies.
+3. University, botanical-garden, museum, or professional horticultural references.
+4. Identifiable online etymology or plant-name references.
+5. Clearly labeled local usage, folklore, or oral tradition.
+
+Sources in levels 3–5 may explain the likely reason for a name, but they do not establish an official botanical etymology. Label the result precisely:
+
+- `直接文献依据` when the naming source itself explains the origin.
+- `命名规则可稳妥解释` for standard Latin/Greek/Chinese naming rules supported by the documented plant trait.
+- `词源学常见解释` for a widely accepted lexical explanation without direct species-level proof.
+- `在线资料归纳，未见植物学原始命名说明` when the explanation is supported by identifiable web references but not by a primary botanical naming source.
+- `民间说法/地方传说，仅作文化解释` for folklore or local tradition.
+- `未查到可靠依据，不作推断` when no defensible explanation can be found.
+
+Never turn an online summary or folk story into a precise historical claim. Do not invent an eponym, date, event, or legend. When presenting a likely explanation, use wording such as: `现有资料通常解释为……；但尚未查到该物种命名者或植物志对这一名称的直接说明。`
 
 ## 2. Dual classification rule
 
