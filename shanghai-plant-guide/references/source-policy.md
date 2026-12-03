@@ -73,7 +73,18 @@ Only include if directly sourced from:
 Do not convert folklore into fact.
 Do not use anonymous or unsourced internet summaries as evidence for poems or folklore. For naming origins, follow the dedicated fallback policy below and label web-based explanations accordingly.
 
-### G. Name origin when scientific sources are silent
+### G. Associated animals and ecological relationships
+
+For claims about insects, birds, mammals, or other animals associated with the target plant, prefer, in order:
+
+1. peer-reviewed species-level ecology or pollination/seed-dispersal studies
+2. authoritative floras, monographs, herbarium or botanical-institute records that document the interaction
+3. government, museum, university, botanical-garden, or biodiversity-database records with a clear plant-specific observation or relationship
+4. reputable regional biodiversity surveys, clearly labeled as lower-tier evidence
+
+Use these sources to support only documented relationships, such as pollination, herbivory, seed dispersal, nesting, shelter, or repeated co-occurrence. Distinguish a confirmed interaction from a shared habitat observation. Do not infer an association from a general family-level statement, a nearby animal list, or a plausible-looking image. If no plant-specific evidence is found, say so explicitly and do not name a companion animal.
+
+### H. Name origin when scientific sources are silent
 
 Name-origin explanation is still required even when a flora or nomenclatural source does not discuss it. Search in this order:
 

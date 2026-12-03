@@ -123,6 +123,21 @@ Rule:
 - Child-observable detail:
 - Touch safety:
 
+## Associated animals and ecological relationships
+
+- Animal / group 1:
+- Scientific name when available:
+- Relationship type: pollination / herbivory / seed dispersal / nesting / shelter / documented co-occurrence:
+- Plant part, season, or interaction detail:
+- Evidence source and confidence:
+- Animal / group 2:
+- Scientific name when available:
+- Relationship type:
+- Plant part, season, or interaction detail:
+- Evidence source and confidence:
+
+Rule: include only plant-specific, source-backed associations. If none are documented, record `未查到该植物与特定动物存在明确关系的可靠依据，不作推断`.
+
 ## Look-alikes
 
 - Species 1:

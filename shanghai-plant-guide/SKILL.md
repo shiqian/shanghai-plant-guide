@@ -63,6 +63,7 @@ This skill should assume the following standing user preferences unless the user
    - `未查到可靠依据，不作推断`
 9. Folk stories, local sayings, and cultural anecdotes may be included only when clearly labeled and must never be merged into the factual explanation.
 10. Folklore, poetry, and traditional cultural material are required collection fields. If no reliable material is found, state that explicitly instead of omitting the section silently.
+10a. Associated animals and ecological relationships require source support. Only include insects, birds, mammals, or other animals when an authoritative source documents the relationship or occurrence. Name the relationship precisely—such as pollination, herbivory, seed dispersal, nesting, shelter, or documented co-occurrence—and cite the source for each claim. Never infer an animal association from geographic proximity, visual plausibility, or a general statement about the plant family.
 11. Do not duplicate the same accepted scientific name and full synonym chain across sections. `名称体系` should answer “what it is called”; `双轨分类` should answer “where it is placed taxonomically”.
 12. Morphology must be species-locked: do not mix in traits from congeners, cultivars, broader family descriptions, or horticultural generalizations unless they are explicitly labeled as comparison notes outside the main morphology section.
 13. Family-name and genus-name explanations must be expanded enough for a non-specialist reader. Do not stop at formulas like `模式属 + -aceae`; explain what the type genus is, what kind of plants it includes, and why that helps the reader understand the family name.
@@ -102,6 +103,7 @@ Collect only the fields needed by the guide:
 - confusion species
 - safety
 - culture/poetry/folk stories
+- documented associated animals and ecological relationships, when relevant
 
 Do not force every field. Sparse but correct is better than complete but shaky.
 But when a field is important to the user's use case and top-tier sources are silent, continue one step down the source ladder and surface the confidence level instead of silently giving up.
@@ -204,7 +206,18 @@ For every trait in this section:
 - avoid wording like “同属植物常常……” unless placed in `近似植物区分`
 - if a statement may come from horticultural mixed material, either remove it or label it as uncertain
 
-## 七、近似植物区分
+## 七、伴生动物与生态关系
+
+Include this section when reliable evidence is available. For each animal or animal group, record:
+
+- 中文名 and scientific name when available
+- relationship type: pollination, herbivory, seed dispersal, nesting, shelter, or documented co-occurrence
+- the specific plant part, season, or interaction involved when documented
+- a source-backed evidence note
+
+If no reliable plant-specific evidence is found, write `未查到该植物与特定动物存在明确关系的可靠依据，不作推断`.
+
+## 八、近似植物区分
 
 For every look-alike listed here, always provide:
 - 中文名
@@ -213,13 +226,13 @@ For every look-alike listed here, always provide:
 
 Do not list an unnamed comparison such as `某园艺种` without at least giving the best available Chinese label and scientific name or stating that a stable scientific identity is unavailable.
 
-## 八、安全提示
+## 九、安全提示
 
-## 九、民俗、诗词与文化关联
+## 十、民俗、诗词与文化关联
 
-## 十、证据与不确定项
+## 十一、证据与不确定项
 
-## 十一、主要依据
+## 十二、主要依据
 
 ## Naming and citation rules
 
@@ -265,6 +278,7 @@ Do not list an unnamed comparison such as `某园艺种` without at least giving
    - cultivar epithet when present
    If a component cannot be explained from a reliable source, state that clearly instead of skipping it silently.
 22. In `近似植物区分`, every comparison taxon must be named in both Chinese and scientific form wherever a stable identification is available.
+23. For `伴生动物与生态关系`, every animal claim must have a corresponding source in `主要依据` and a clear evidence note. Do not convert a general pollinator list, regional species list, or habitat observation into a species-specific plant association without direct support.
 
 ## When the request is ambiguous
 
